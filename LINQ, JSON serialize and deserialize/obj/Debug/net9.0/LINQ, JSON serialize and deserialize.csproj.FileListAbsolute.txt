@@ -1,0 +1,17 @@
+/Users/rashad/Desktop/LINQ, JSON serialize and deserialize/LINQ, JSON serialize and deserialize/bin/Debug/net9.0/LINQ, JSON serialize and deserialize
+/Users/rashad/Desktop/LINQ, JSON serialize and deserialize/LINQ, JSON serialize and deserialize/bin/Debug/net9.0/LINQ, JSON serialize and deserialize.deps.json
+/Users/rashad/Desktop/LINQ, JSON serialize and deserialize/LINQ, JSON serialize and deserialize/bin/Debug/net9.0/LINQ, JSON serialize and deserialize.runtimeconfig.json
+/Users/rashad/Desktop/LINQ, JSON serialize and deserialize/LINQ, JSON serialize and deserialize/bin/Debug/net9.0/LINQ, JSON serialize and deserialize.dll
+/Users/rashad/Desktop/LINQ, JSON serialize and deserialize/LINQ, JSON serialize and deserialize/bin/Debug/net9.0/LINQ, JSON serialize and deserialize.pdb
+/Users/rashad/Desktop/LINQ, JSON serialize and deserialize/LINQ, JSON serialize and deserialize/obj/Debug/net9.0/LINQ, JSON serialize and deserialize.GeneratedMSBuildEditorConfig.editorconfig
+/Users/rashad/Desktop/LINQ, JSON serialize and deserialize/LINQ, JSON serialize and deserialize/obj/Debug/net9.0/LINQ, JSON serialize and deserialize.AssemblyInfoInputs.cache
+/Users/rashad/Desktop/LINQ, JSON serialize and deserialize/LINQ, JSON serialize and deserialize/obj/Debug/net9.0/LINQ, JSON serialize and deserialize.AssemblyInfo.cs
+/Users/rashad/Desktop/LINQ, JSON serialize and deserialize/LINQ, JSON serialize and deserialize/obj/Debug/net9.0/LINQ, JSON serialize and deserialize.csproj.CoreCompileInputs.cache
+/Users/rashad/Desktop/LINQ, JSON serialize and deserialize/LINQ, JSON serialize and deserialize/obj/Debug/net9.0/LINQ, JSON serialize and deserialize.dll
+/Users/rashad/Desktop/LINQ, JSON serialize and deserialize/LINQ, JSON serialize and deserialize/obj/Debug/net9.0/refint/LINQ, JSON serialize and deserialize.dll
+/Users/rashad/Desktop/LINQ, JSON serialize and deserialize/LINQ, JSON serialize and deserialize/obj/Debug/net9.0/LINQ, JSON serialize and deserialize.pdb
+/Users/rashad/Desktop/LINQ, JSON serialize and deserialize/LINQ, JSON serialize and deserialize/obj/Debug/net9.0/LINQ, JSON serialize and deserialize.genruntimeconfig.cache
+/Users/rashad/Desktop/LINQ, JSON serialize and deserialize/LINQ, JSON serialize and deserialize/obj/Debug/net9.0/ref/LINQ, JSON serialize and deserialize.dll
+/Users/rashad/Desktop/LINQ, JSON serialize and deserialize/LINQ, JSON serialize and deserialize/bin/Debug/net9.0/Newtonsoft.Json.dll
+/Users/rashad/Desktop/LINQ, JSON serialize and deserialize/LINQ, JSON serialize and deserialize/obj/Debug/net9.0/LINQ, JSON serialize and deserialize.csproj.AssemblyReference.cache
+/Users/rashad/Desktop/LINQ, JSON serialize and deserialize/LINQ, JSON serialize and deserialize/obj/Debug/net9.0/LINQ, JS.263B7541.Up2Date
